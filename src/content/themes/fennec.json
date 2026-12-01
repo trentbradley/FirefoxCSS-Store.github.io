@@ -22,12 +22,17 @@
     "vertical tabs"
   ],
   "submitterRole": "legacy",
-  "status": "published",
+  "status": "archived",
   "catalogIndex": 133,
   "stats": {
-    "stars": 68,
+    "stars": 65,
     "updatedAt": "2026-05-09T02:38:55Z",
     "ownerAvatar": "https://avatars.githubusercontent.com/u/6378995?v=4",
     "accessible": true
+  },
+  "retirement": {
+    "reason": "repository-archived",
+    "checkedAt": "2026-12-01T21:28:51.627Z",
+    "details": "Repository is archived by its owner."
   }
 }
